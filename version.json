@@ -1,7 +1,9 @@
 {
-  "latest": "3.2.9",
+  "latest": "3.2.10",
   "min": "3.2.1",
   "notes": [
-    "Ticket Botunda Buyuk Değişiklik"
+    "Ticketda Acılan Ticket Kısmı degıstı",
+    "Legal ekip bot uptadelendi",
+    "Giveaway Bot"
   ]
 }
