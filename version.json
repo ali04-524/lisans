@@ -1,9 +1,9 @@
 {
-  "latest": "3.2.10",
+  "latest": "3.2.11",
   "min": "3.2.1",
   "notes": [
-    "Ticketda Acılan Ticket Kısmı degıstı",
-    "Legal ekip bot uptadelendi",
-    "Giveaway Bot"
+    "Lisans Sorunu Çozuldu",
+    "Gecikmeler Hızlandırıldı",
+    "Guvenlık Acıkları Kapatıldı"
   ]
 }
