@@ -1,9 +1,10 @@
 {
-  "latest": "3.2.11",
+  "latest": "3.2.12",
   "min": "3.2.1",
   "notes": [
-    "Lisans Sorunu Çozuldu",
-    "Gecikmeler Hızlandırıldı",
-    "Guvenlık Acıkları Kapatıldı"
+    "panel akıcılık artışı",
+    "gecikmeler azaltıldı",
+    "welcome mesajı degisti",
+    "yeni gelene dm mesajı degisti"
   ]
 }
