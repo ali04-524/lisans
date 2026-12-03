@@ -1,8 +1,9 @@
 {
-  "latest": "3.2.13",
+  "latest": "3.2.14",
   "min": "3.2.1",
   "notes": [
-    "Ticket Puanlama Sistemi",
-    "Loglarda Sadelik ve Soft Gecişler"
+    "Party Bot Guncelleme",
+    "Guvenlık Sorunları Giderildi",
+    "Lisans Sorunları Giderildi"
   ]
 }
