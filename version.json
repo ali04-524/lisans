@@ -1,9 +1,16 @@
 {
-  "latest": "3.2.14",
+  "latest": "3.2.15",
   "min": "3.2.1",
   "notes": [
-    "Party Bot Guncelleme",
-    "Guvenlık Sorunları Giderildi",
-    "Lisans Sorunları Giderildi"
-  ]
+    "Lisans ve güncelleme güvenliği güçlendirildi",
+    "Yönetim botuna ban sınırı eklendi: kısa sürede çok fazla ban atan yetkili geçici olarak kilitlenir"
+  ],
+  "signed2": {
+    "body": "eyJraW5kIjoidmVyc2lvbiIsImxhdGVzdCI6IjMuMi4xNSIsIm1pbiI6IjMuMi4xIiwibm90ZXMiOlsiTGlzYW5zIHZlIGfDvG5jZWxsZW1lIGfDvHZlbmxpxJ9pIGfDvMOnbGVuZGlyaWxkaSIsIlnDtm5ldGltIGJvdHVuYSBiYW4gc8SxbsSxcsSxIGVrbGVuZGk6IGvEsXNhIHPDvHJlZGUgw6dvayBmYXpsYSBiYW4gYXRhbiB5ZXRraWxpIGdlw6dpY2kgb2xhcmFrIGtpbGl0bGVuaXIiXSwic2hhMjU2IjoiNzg4YjRhMjllOGYyYzQ4ZDU2ZjE0ZWYwNzdjZTNlOWI2MTA2YmIxMWVhZDAxOTIyOTBmMTVkMmU2ODRmM2U3OCIsInNpemUiOjc4OTMyNTQ4fQ",
+    "sig": "ijdY7cFCHTivwYp6mmNrKWvhILyyz31n3tdHe07Dp2jvEqvCZQ3-JyAI90aCdGS03EI4YwqSBuXZZeDqOZJxBw"
+  },
+  "signed": {
+    "body": "eyJraW5kIjoidmVyc2lvbiIsImxhdGVzdCI6IjMuMi4xNSIsIm1pbiI6IjMuMi4xIiwibm90ZXMiOlsiTGlzYW5zIHZlIGfDvG5jZWxsZW1lIGfDvHZlbmxpxJ9pIGfDvMOnbGVuZGlyaWxkaSIsIlnDtm5ldGltIGJvdHVuYSBiYW4gc8SxbsSxcsSxIGVrbGVuZGk6IGvEsXNhIHPDvHJlZGUgw6dvayBmYXpsYSBiYW4gYXRhbiB5ZXRraWxpIGdlw6dpY2kgb2xhcmFrIGtpbGl0bGVuaXIiXSwic2hhMjU2IjoiNzg4YjRhMjllOGYyYzQ4ZDU2ZjE0ZWYwNzdjZTNlOWI2MTA2YmIxMWVhZDAxOTIyOTBmMTVkMmU2ODRmM2U3OCIsInNpemUiOjc4OTMyNTQ4fQ",
+    "sig": "iUk1AahcSFIyfy4JUIe7mdxSl3XrqeCgzQ-fTPnN8rjeIsiyTEGV-aiUcHTadg1ETFaD9MT1YX8mU_zP8M32Ag"
+  }
 }
